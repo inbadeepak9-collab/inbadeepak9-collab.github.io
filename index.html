@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Distributed State Reconciliation Strategies for Establishing Consistent Customer Transaction State Across Mobile Devices, Application Services, Cloud Platforms, and External Systems</title>
+  
+  <!-- Google Scholar Highwire Press Meta Tags -->
+  <meta name="citation_title" content="Distributed State Reconciliation Strategies for Establishing Consistent Customer Transaction State Across Mobile Devices, Application Services, Cloud Platforms, and External Systems">
+  <meta name="citation_author" content="Inba, Deepak">
+  <meta name="citation_publication_date" content="2026/12/08">
+  <meta name="citation_online_date" content="2026/12/08">
+  <meta name="citation_technical_report_institution" content="Independent Researcher">
+  <meta name="citation_keywords" content="Distributed systems, event-driven architecture, eventual consistency, idempotency, mobile synchronization, transaction reconciliation, transaction recovery">
+  <meta name="citation_pdf_url" content="https://inbadeepak9-collab.github.io/paper1.pdf">
+  <meta name="description" content="This article proposes the Cross-Platform Transaction State Reconciliation Framework (CP-TSRF), an architecture that separates authoritative history, customer projections, and external-operation evidence.">
+</head>
+<body style="font-family: Georgia, serif; max-width: 820px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #111;">
+
+  <h1>Distributed State Reconciliation Strategies for Establishing Consistent Customer Transaction State Across Mobile Devices, Application Services, Cloud Platforms, and External Systems</h1>
+
+  <p><strong>Author:</strong> Deepak Inba<br>
+  <strong>Affiliation:</strong> Independent Researcher<br>
+  <strong>Date:</strong> December 8, 2026</p>
+
+  <hr>
+
+  <h2>Abstract</h2>
+  <p>Customer transactions traverse intermittently connected devices, cloud services, event streams, and external systems that do not share an atomic commit protocol. A valid database commit can therefore coexist with a stale customer view or an unresolved financial effect. Database consistency models, offline synchronization, and durable workflows address different parts of this problem but do not by themselves specify when externally governed evidence may change a customer-facing outcome. This article proposes the Cross-Platform Transaction State Reconciliation Framework (CP-TSRF), an architecture that separates authoritative history, customer projections, and external-operation evidence. It couples a per-transaction revision register and atomic event publication intent with policy-gated reconciliation, scoped deduplication, and durable tracking of ambiguous external effects. A formal state model specifies adoption, conflict, and integrity predicates. Three algorithms describe command admission, external outcome reconciliation, and projection repair. Analytical arguments show how the proposed rules preserve a unique accepted history under stated storage assumptions, why replay need not repeat side effects, and why subscriber convergence does not imply external completion. A structured comparison of published database benchmarks and documented integration contracts establishes the boundaries of existing guarantees; it does not measure CP-TSRF. No live operational data or new experimental observations were collected. The evaluation protocol defines fault schedules, baselines, and metrics for subsequent validation. The practical contribution is a decision procedure for distinguishing durable receipt from verified completion and for recovering without treating a remote timeout as proof of failure.</p>
+
+  <p><strong>Index Terms:</strong> Distributed systems, event-driven architecture, eventual consistency, idempotency, mobile synchronization, transaction reconciliation, transaction recovery.</p>
+
+  <p style="margin-top: 24px;">
+    <a href="paper1.pdf" style="display: inline-block; background-color: #1a56db; color: #fff; padding: 10px 18px; text-decoration: none; border-radius: 4px; font-family: sans-serif; font-weight: bold;">Download Full Paper (PDF)</a>
+  </p>
+
+</body>
+</html>
