@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://inbadeepak9-collab.github.io/sitemap.xml
